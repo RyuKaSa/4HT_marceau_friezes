@@ -6,7 +6,7 @@
 |---|---|
 | 1. Lean kernel | Passed (Lean 4.29.0, standard axioms only) |
 | 2. Statement fidelity (Claude, AI) | Passed, with one interpretation (positive integer entries) |
-| 3. Human review (RyuKaSa) | Not yet |
+| 3. Human review (RyuKaSa) | Passed (not a specialist review) |
 | Novelty | No earlier proof found (infinite-frieze literature not fully checked: see novelty.md) |
 
 - [problem.md](problem.md): the problem

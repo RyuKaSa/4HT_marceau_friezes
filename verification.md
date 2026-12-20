@@ -24,5 +24,8 @@ Three separate levels. A higher level does not replace a lower level.
 
 ## Level 3: human review (RyuKaSa)
 
-- **Status:** not yet.
-- **What to read:** `proof/Proof.lean` lines 13-39 (definitions and `Statement`), lines 40-58 (a test on an example) and lines 346-368 (final theorems), next to pages 1-2 and 10 of the paper.
+- **Status:** passed, 2026-12-20.
+- **Read:** the definitions, `Statement` and the tests (`proof/Proof.lean` lines 1-62), and the final theorems (lines 345-372).
+- **Finding:** both `marceau` and `marceau_infinite` are proved, and the statement is faithful to Marceau's conjecture.
+- **Reviewer:** RyuKaSa. Background in machine learning, not in frieze patterns.
+- **Expert review:** not yet.
