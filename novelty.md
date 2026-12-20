@@ -21,6 +21,13 @@ BPT Remark 4.7 gives a test for periodic sequences. Two neighbouring 1s mean the
 - (a) two 1s in the row are never at distance 1 or 2;
 - (b) if a 1 is next to a 2, the entries on the two outer sides are 5 or more.
 
+Two details make this route complete:
+- **One deletion per step.** Remark 4.7 deletes one 1 at a time, in a sequence whose shortest period is at least 3. "Delete every 1" is a series of single deletions. This is valid because lemma (a) puts the 1s at distance 3 or more, so each deletion changes only its own two neighbours.
+- **Short periods.** A deletion can reduce the shortest period to 2 or 1, and Remark 4.7 then gives no test. Two cases remain.
+  - If all entries are 2 or more, the sequence starts an infinite frieze, for every period: 2, 2, 2, … starts one, and BPT Theorem 2.1 allows entries to increase.
+  - The only other case is the period (1, c) with c ≥ 4. For c = 4, a direct computation gives the column 1, 1, 3, 2, 5, 3, 7, …, which is positive. Larger c follows by Theorem 2.1.
+  - Claude checked numerically, with exact rationals, that (1, 4) and (1, 5) give positive integers with no row of 1s for 29 rows, and that (1, 3) fails.
+
 The two lemmas come from the diamond rule on five rows, and they are the core of this proof. BPT replaces only the last step (the weights and the comparison argument). Tschabold (2015) has a weaker form of (a): no two adjacent 1s. No source states the distance-2 fact or (b).
 
 **Conclusion:** the result follows from BPT 2016 (Remark 4.7) only with an argument that nobody has written down. The status stays "no prior proof found". An expert should confirm this.
